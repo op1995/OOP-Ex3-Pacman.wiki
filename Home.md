@@ -10,7 +10,11 @@ There are two options in the game, the **manual** robot movement by the user and
 ![](https://img.techpowerup.org/200119/screen-shot-2020-01-19-at-19-43-17.png)
 ### 3. Pick which scenario.
 ![](https://img.techpowerup.org/200119/screen-shot-2020-01-19-at-19-43-34.png)
-## Examples:
+
+### Options
 
 ### 1. Manual Option.
+#### pick a robot by clicking on the robot and then 
+a fruit by clicking on the fruit, then the robot will eat the fruit.
 ### 2. Automatic Option.
+#### Watch.
