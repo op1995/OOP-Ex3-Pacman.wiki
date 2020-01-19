@@ -6,3 +6,4 @@ Let's explain how the automatic works:
 
 2. then it will move the robot to the fruit with our shortest path algorithms.
 
+![](https://img.techpowerup.org/200119/screen-shot-2020-01-19-at-20-07-00.png)
