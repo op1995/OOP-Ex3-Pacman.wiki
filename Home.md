@@ -4,7 +4,12 @@ This project is made to run a game of fruit eating robots.
 There are two options in the game, the **manual** robot movement by the user and the **automatic** robot movement by the algorithms.
 
 ## How to run the game?
-
+### 1. Go to the MyGameGUI in the gameClient package.
+![](https://img.techpowerup.org/200119/screen-shot-2020-01-19-at-19-42-51.png)
+### 2. Click on run.
+![](https://img.techpowerup.org/200119/screen-shot-2020-01-19-at-19-43-17.png)
+### 3. Pick which Option you want.
+![](https://img.techpowerup.org/200119/screen-shot-2020-01-19-at-19-43-34.png)
 ## Examples:
 
 ### 1. Manual Option.
