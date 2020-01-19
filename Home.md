@@ -15,6 +15,6 @@ There are two options in the game, the **manual** robot movement by the user and
 
 ### 1. Manual Option.
 #### pick a robot by clicking on the robot and then 
-a fruit by clicking on the fruit, then the robot will eat the fruit.
+#### a fruit by clicking on the fruit, then the robot will eat the fruit.
 ### 2. Automatic Option.
 #### Watch.
