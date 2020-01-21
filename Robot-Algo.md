@@ -37,3 +37,13 @@ isOnEdge(Point3D p, Point3D src, Point3D dest) {
 	}
 }
 ```
+## Method 2 findEdge(Fruit f):
+This method find the Edge of a given fruit.
+In this method we pass on every edge and then we check if the fruit is on the Edge
+with the isOnEdge(Point3D p, Edge e, int type, DGraph g) Method 1.
+
+## Method 3 getClosestFruit(int robot, game_service game, DGraph gameGraph):
+This Method finds the closest Fruit to a given Robot.
+In This method we git a robot ID and we find the closest Fruit to the Robot using out Shortest Path Algorithm. 
+
+** If you want to know how out Shortest Path Algorithm works go to [The Maze Of Waze](https://github.com/IbrahemChahine/TheMazeOfWaze.git) and you will get more Information About the algorithm.
