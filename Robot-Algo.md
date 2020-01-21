@@ -1,5 +1,5 @@
 # Description
-In this class we implemented are algorithms for the Automatic Option in the Game.
+In this class we implemented the algorithms for the Automatic Option in the Game.
 
 # Here we will explain the methods in the Class.
 
