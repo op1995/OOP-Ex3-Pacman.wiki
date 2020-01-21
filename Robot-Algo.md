@@ -40,7 +40,7 @@ isOnEdge(Point3D p, Point3D src, Point3D dest) {
 ## Method 2 findEdge(Fruit f):
 This method find the Edge of a given fruit.
 In this method we pass on every edge and then we check if the fruit is on the Edge
-with the isOnEdge(Point3D p, Edge e, int type, DGraph g) Method 1.
+with the isOnEdge(Point3D p, Edge e, int type, DGraph g) Method.
 
 ## Method 3 getClosestFruit(int robot, game_service game, DGraph gameGraph):
 This Method finds the closest Fruit to a given Robot.
