@@ -46,4 +46,4 @@ with the isOnEdge(Point3D p, Edge e, int type, DGraph g) Method 1.
 This Method finds the closest Fruit to a given Robot.
 In This method we git a robot ID and we find the closest Fruit to the Robot using out Shortest Path Algorithm. 
 
-** If you want to know how out Shortest Path Algorithm works go to [The Maze Of Waze](https://github.com/IbrahemChahine/TheMazeOfWaze.git) and you will get more Information About the algorithm.
+If you want to know how our ** Shortest Path Algorithm ** works go to [The Maze Of Waze](https://github.com/IbrahemChahine/TheMazeOfWaze.git) and you will get more Information About the algorithm.
